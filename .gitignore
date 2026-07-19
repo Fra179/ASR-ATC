@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+.mypy_cache/
+.pytest_cache/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Cloud-training archive produced by create-zip.sh
+*.zip
+
+*.tar.gz
+uv.lock
+plots/
+dataset/
